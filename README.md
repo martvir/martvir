@@ -1,0 +1,60 @@
+# Hi, I'm Vinícius Martins 👋
+
+🎓 **Computer Science Student (2nd Year) @ UNIOESTE**  
+📍 Foz do Iguaçu, PR — Brazil
+
+Focused on C, C++, algorithms, and software fundamentals.
+
+Here on GitHub, I document my study progress, practice exercises, and small projects as I strengthen my foundation in programming.
+
+I also hold a **completed English course certification (Wizard)**, which helps me navigate documentation, technical content, and connect with the global tech community.
+
+---
+
+## 🌐 Where to find me
+
+<p align="left">
+  <a href="https://github.com/martvir">
+    <img src="https://img.shields.io/badge/GitHub-martvir-181717?style=for-the-badge&logo=github" />
+  </a>
+
+## 🧠 What I'm focusing on
+
+-   🎓 Computer Science coursework @ UNIOESTE
+-   ⚙️ Practicing **C** and learning **C++**
+-   🧩 Problem solving & programming fundamentals
+
+---
+
+## 🛠️ Tech Stack & Learning
+
+### Languages
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=martvir&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martvir&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🚀 Goal
+
+> _"Building a strong foundation today to solve complex problems tomorrow."_
+
+---
+
+⭐ Feel free to explore my repositories  
+🤝 Always open to connecting with fellow students and developers!
