@@ -17,12 +17,18 @@ I also hold a **completed English course certification at Wizard by Pearson**, w
   <a href="https://github.com/martvir">
     <img src="https://img.shields.io/badge/GitHub-martvir-181717?style=for-the-badge&logo=github" />
   </a>
+  <a href="https://leetcode.com/u/martvi/">
+    <img src="https://img.shields.io/badge/LeetCode-martvi-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+---
 
 ## 🧠 What I'm focusing on
 
--   🎓 Computer Science coursework @ UNIOESTE
--   ⚙️ Practicing **C** and learning **C++**
--   🧩 Problem solving & programming fundamentals
+- 🎓 Computer Science coursework @ UNIOESTE
+- ⚙️ Practicing **C** and learning **C++**
+- 🧩 Problem solving & programming fundamentals
 
 ---
 
