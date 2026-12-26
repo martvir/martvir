@@ -44,13 +44,13 @@ I also hold a **completed English course certification (Wizard)**, which helps m
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=martvir&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martvir&layout=compact&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=martvir&show_icons=true&theme=dark&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martvir&layout=compact&theme=dark" />
 </p>
 
 <p align="left">
   <a href="https://leetcode.com/u/martvir/">
-    <img src="https://leetcard.jacoblin.cool/martvi?theme=tokyonight&font=Karma&ext=heatmap" />
+    <img src="https://leetcard.jacoblin.cool/martvi?theme=dark&font=Karma&ext=heatmap" />
   </a>
 </p>
 
