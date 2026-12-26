@@ -50,8 +50,8 @@ I also hold a **completed English course certification at Wizard by Pearson**, w
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=martvir&show_icons=true&theme=dark&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martvir&layout=compact&theme=dark" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=martvir&show_icons=true&theme=dark&v=2" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martvir&layout=compact&theme=dark&v=2" />
 </p>
 
 <p align="left">
