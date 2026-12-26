@@ -27,7 +27,7 @@ I also hold a **completed English course certification at Wizard by Pearson**, w
 ## 🧠 What I'm focusing on
 
 - 🎓 Computer Science coursework @ UNIOESTE
-- ⚙️ Practicing **C** and learning **C++**
+- ⚙️ Practicing **C** and **C++**
 - 🧩 Problem solving & programming fundamentals
 
 ---
