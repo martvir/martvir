@@ -50,7 +50,7 @@ I also hold a **completed English course certification (Wizard)**, which helps m
 
 <p align="left">
   <a href="https://leetcode.com/u/martvir/">
-    <img src="https://leetcard.jacoblin.cool/martvir?theme=tokyonight&font=Karma&ext=heatmap" />
+    <img src="https://leetcard.jacoblin.cool/martvi?theme=tokyonight&font=Karma&ext=heatmap" />
   </a>
 </p>
 
