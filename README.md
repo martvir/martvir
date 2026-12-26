@@ -48,11 +48,11 @@ I also hold a **completed English course certification (Wizard)**, which helps m
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martvir&layout=compact&theme=tokyonight" />
 </p>
 
----
-
-## 🚀 Goal
-
-> _"Building a strong foundation today to solve complex problems tomorrow."_
+<p align="left">
+  <a href="https://leetcode.com/u/martvir/">
+    <img src="https://leetcard.jacoblin.cool/martvir?theme=tokyonight&font=Karma&ext=heatmap" />
+  </a>
+</p>
 
 ---
 
