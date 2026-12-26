@@ -34,7 +34,7 @@ I also hold a **completed English course certification at Wizard by Pearson**, w
 
 ## 🚀 Featured Repository
 
-- **[leetcode-solutions](https://github.com/martvir/leetcode-solutions)** — My C++ & C solutions and study notes from LeetCode.
+- **[leetcode-solutions](https://github.com/martvir/leetcode-solutions)** — My C++ solutions to LeetCode problems.
 
 ---
 
