@@ -7,7 +7,7 @@ Focused on C, C++, algorithms, and software fundamentals.
 
 Here on GitHub, I document my study progress, practice exercises, and small projects as I strengthen my foundation in programming.
 
-I also hold a **completed English course certification (Wizard)**, which helps me navigate documentation, technical content, and connect with the global tech community.
+I also hold a **completed English course certification at Wizard by Pearson**, which helps me navigate documentation, technical content, and connect with the global tech community.
 
 ---
 
