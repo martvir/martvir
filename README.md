@@ -47,4 +47,27 @@ I also hold a **completed English course certification at Wizard by Pearson**, w
 
 ### Tools
 
-![Git](
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=martvir&theme=github_dark" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=martvir&theme=github_dark" />
+</p>
+
+<p align="left">
+  <a href="https://leetcode.com/u/martvi/">
+    <img src="https://leetcard.jacoblin.cool/martvi?theme=dark&font=Karma&ext=heatmap" />
+  </a>
+</p>
+
+---
+
+⭐ Feel free to explore my repositories  
+🤝 Always open to connecting with fellow students and developers!
+
