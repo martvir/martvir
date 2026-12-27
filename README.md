@@ -24,8 +24,7 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 
 ## 🧠 What I'm focusing on
 
-- 🎓 Computer Science coursework @ UNIOESTE
-- ⚙️ Practicing **C** and **C++**
+- ⚙️ Practicing **C++**
 - 🧩 Problem solving & programming fundamentals
 
 ---
