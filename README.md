@@ -13,10 +13,10 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 
 <p align="left">
   <a href="https://github.com/martvir">
-    <img src="https://img.shields.io/badge/GitHub-martvir-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-vncds-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://leetcode.com/u/martvi/">
-    <img src="https://img.shields.io/badge/LeetCode-martvi-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+    <img src="https://img.shields.io/badge/LeetCode-vncds-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 
 ## 🚀 Featured Repository
 
-- **[leetcode-solutions](https://github.com/martvir/leetcode-solutions)** — My C++ solutions to LeetCode problems.
+- **[leetcode-solutions](https://github.com/vncds/leetcode-solutions)** — My C++ solutions to LeetCode problems.
 
 ---
 
@@ -53,12 +53,12 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=martvir&theme=github_dark" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=martvir&theme=github_dark" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vncds&theme=github_dark" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vncds&theme=github_dark" />
 </p>
 
 <p align="left">
-  <a href="https://leetcode.com/u/martvi/">
+  <a href="https://leetcode.com/u/vncds/">
     <img src="https://leetcard.jacoblin.cool/martvi?theme=dark&font=Karma&ext=heatmap" />
   </a>
 </p>
