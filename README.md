@@ -59,7 +59,7 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 
 <p align="left">
   <a href="https://leetcode.com/u/vncds/">
-    <img src="https://leetcard.jacoblin.cool/martvi?theme=dark&font=Karma&ext=heatmap" />
+    <img src="https://leetcard.jacoblin.cool/vncds?theme=dark&font=Karma&ext=heatmap" />
   </a>
 </p>
 
