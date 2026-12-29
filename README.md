@@ -30,9 +30,6 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 ## 🚀 Featured Repository
 
 - **[leetcode-solutions](https://github.com/vncds/leetcode-solutions)** — My C++ solutions to LeetCode problems.
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://github.com/vncds/leetcode-solutions/tree/main/leet-code-solutions)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 [![Last commit on main](https://img.shields.io/github/last-commit/vncds/leetcode-solutions/main?style=for-the-badge&logo=github&label=Last%20commit)](https://github.com/vncds/leetcode-solutions/commits/main/)
 
 ---
@@ -66,5 +63,3 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 </p>
 
 ---
-
-🤝 Feel free to explore my repositories  
