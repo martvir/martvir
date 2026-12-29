@@ -1,71 +1,60 @@
+<img src="./assets/header.svg" width="100%" alt="Vinícius Martins, Computer Science Student at UNIOESTE" />
+
+<div align="center">
+
 # Hi, I'm Vinícius Martins 👋
 
-🎓 **Computer Science Student (2nd Year) @ UNIOESTE**  
+🎓 **Computer Science Student (2nd Year) @ UNIOESTE**<br/>
 📍 Foz do Iguaçu, PR — Brazil
 
 Focused on C, C++, algorithms, and software fundamentals.
 
 Here on GitHub, I document my study progress, practice exercises, and small projects as I strengthen my foundation in programming.
 
----
-
 ## 🌐 Where to find me
 
-<p align="left">
-  <a href="https://github.com/martvir">
-    <img src="https://img.shields.io/badge/GitHub-vncds-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://leetcode.com/u/martvi/">
-    <img src="https://img.shields.io/badge/LeetCode-vncds-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
+<a href="https://github.com/vncds"><img src="https://img.shields.io/badge/GitHub-vncds-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: vncds" /></a>
+<a href="https://leetcode.com/u/vncds/"><img src="https://img.shields.io/badge/LeetCode-vncds-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode: vncds" /></a>
 
----
+</div>
 
 ## 🧠 What I'm focusing on
 
 - ⚙️ Practicing **C++**
 - 🧩 Problem solving & programming fundamentals
 
----
-
 ## 🚀 Featured Repository
 
-- **[leetcode-solutions](https://github.com/vncds/leetcode-solutions)** — My C++ solutions to LeetCode problems.
-
----
+> **[leetcode-solutions](https://github.com/vncds/leetcode-solutions)** — My C++ solutions to LeetCode problems.
+>
+> ![Top language](https://img.shields.io/github/languages/top/vncds/leetcode-solutions?style=flat-square&color=00599C)
+> ![Last commit](https://img.shields.io/github/last-commit/vncds/leetcode-solutions?style=flat-square&color=2ea043)
 
 ## 🛠️ Tech Stack & Learning
 
-### Languages
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
----
+<table align="center">
+  <tr>
+    <th>Languages</th>
+    <th>Tools</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=c,cpp" alt="C, C++" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" /></td>
+  </tr>
+</table>
 
 ## 📊 GitHub Stats
 
-<p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vncds&theme=github_dark" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vncds&theme=github_dark" />
-</p>
+<div align="center">
 
-<p align="left">
-  <a href="https://leetcode.com/u/vncds/">
-    <img src="https://leetcard.jacoblin.cool/vncds?theme=dark&font=Karma&ext=heatmap" />
-  </a>
-</p>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vncds&theme=github_dark" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vncds&theme=github_dark" alt="Repositories per language" />
+
+<a href="https://leetcode.com/u/vncds/"><img src="https://leetcard.jacoblin.cool/vncds?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats" /></a>
 
 ---
 
-⭐ Feel free to explore my repositories  
+⭐ Feel free to explore my repositories<br/>
 🤝 Always open to connecting with fellow students and developers!
 
-Já altere aqui
+</div>
