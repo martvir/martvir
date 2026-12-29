@@ -30,8 +30,6 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 ## 🚀 Featured Repository
 
 - **[leetcode-solutions](https://github.com/vncds/leetcode-solutions)** — My C++ solutions to LeetCode problems.
-[![Last commit on main](https://img.shields.io/github/last-commit/vncds/leetcode-solutions/main?style=for-the-badge&logo=github&label=Last%20commit)](https://github.com/vncds/leetcode-solutions/commits/main/)
-
 ---
 
 ## 🛠️ Tech Stack & Learning
