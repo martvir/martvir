@@ -53,21 +53,13 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vncds&theme=github_dark" alt="Profile Details" />
-</p>
-
-<p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vncds&theme=github_dark&utcOffset=-3" alt="Productive Time" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vncds&theme=github_dark" alt="Most Commit Language" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vncds&theme=github-compact&hide_border=true" alt="Activity Graph" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vncds&theme=github_dark" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vncds&theme=github_dark" />
 </p>
 
 <p align="left">
   <a href="https://leetcode.com/u/vncds/">
-    <img src="https://leetcard.jacoblin.cool/vncds?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/vncds?theme=dark&font=Karma&ext=heatmap" />
   </a>
 </p>
 
@@ -75,3 +67,5 @@ Here on GitHub, I document my study progress, practice exercises, and small proj
 
 ⭐ Feel free to explore my repositories  
 🤝 Always open to connecting with fellow students and developers!
+
+Já altere aqui
