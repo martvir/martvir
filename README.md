@@ -1,6 +1,6 @@
 # Hi, I'm Vinícius Martins 👋
 
-🎓 **Computer Science Student (2nd Year) @ UNIOESTE**  
+🎓 **Computer Science Student @ UNIOESTE**  
 📍 Foz do Iguaçu, PR — Brazil
 
 Here on GitHub, I document my study progress, practice exercises, and small projects as I strengthen my foundation in programming.
